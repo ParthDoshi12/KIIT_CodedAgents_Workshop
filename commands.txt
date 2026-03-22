@@ -1,0 +1,12 @@
+python -m venv .venv
+
+.venv\Scripts\activate
+
+pip install uipath-langchain
+
+uipath new KIITAgent
+
+uipath auth
+
+uipath init
+
